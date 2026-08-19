@@ -1,7 +1,0 @@
-[tools]
-uv = "latest"
-
-[tasks.serve]
-description = "Markdownドキュメントをローカルサーバーで表示する"
-run = "uvx git+https://github.com/backpaper0/markserve -p 8765 -o"
-
