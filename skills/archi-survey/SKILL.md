@@ -37,7 +37,7 @@ description: システムのアーキテクチャや開発プロセスを検討�
 
 ### 5. ドキュメント化
 
-`.claude/skills/archi-survey/templates/survey.md` をベースに、`docs/survey/YYYY-MM-DD-<slug>.md` として書き出す。
+本スキルの `templates/survey.md` をベースに、`docs/survey/YYYY-MM-DD-<slug>.md` として書き出す。
 
 - `YYYY-MM-DD` は作成日、`<slug>` は検討テーマを表す短い英数字スラッグ
 - 既存の類似ドキュメントが `docs/survey/` にある場合は、新規作成ではなく更新を検討する

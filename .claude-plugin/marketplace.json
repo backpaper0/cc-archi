@@ -1,0 +1,15 @@
+{
+  "name": "cc-archi",
+  "description": "ITアーキテクト向けエージェントスキル集（archi-survey / archi-adr / archi-design）を配布するマーケットプレイス。",
+  "owner": {
+    "name": "Uragami Taichi",
+    "email": "backpaper0@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "cc-archi",
+      "source": ".",
+      "description": "ITアーキテクトのタスク（アーキテクチャ・開発プロセスの検討、ADR作成、技術文書作成）を支援するエージェントスキル集。"
+    }
+  ]
+}

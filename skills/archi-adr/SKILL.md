@@ -30,7 +30,7 @@ description: docs/survey/ の検討資料をもとにADR（Architecture Decision
 
 ### 5. MADR形式で執筆
 
-`.claude/skills/archi-adr/templates/adr.md` をベースに `docs/adr/NNNN-<slug>.md` として書き出す。
+本スキルの `templates/adr.md` をベースに `docs/adr/NNNN-<slug>.md` として書き出す。
 
 - Status は原則 `proposed` から開始する
 - 決定事項が既存ADRを置き換える場合は、既存ADRのStatusを `superseded by ADR-NNNN` に更新し、新ADRの本文にも置き換え元を明記する
