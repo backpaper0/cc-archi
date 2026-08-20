@@ -54,3 +54,4 @@ npx skills add backpaper0/cc-archi --skill archi-design -a github-copilot
 
 - `.claude-plugin/`: Claude Codeプラグイン／マーケットプレイスのマニフェスト（`plugin.json` / `marketplace.json`）
 - `skills/`: スキル本体（`SKILL.md` + `templates/`）。Claude Codeプラグインと `vercel-labs/skills` CLI の両方がこの構成をそのまま読み込む
+- `.claude/skills/`: このリポジトリ自体のメンテナンス用ローカルスキル（`bump-version`）。配布物には含まれない
