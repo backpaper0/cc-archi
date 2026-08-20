@@ -1,7 +1,7 @@
 {
   "name": "cc-archi",
   "displayName": "ITアーキテクト向けエージェントスキル集",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "ITアーキテクトのタスク（アーキテクチャ・開発プロセスの検討、ADR作成、技術文書作成）を支援するエージェントスキル集。",
   "author": {
     "name": "Uragami Taichi",
