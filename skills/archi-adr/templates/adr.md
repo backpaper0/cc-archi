@@ -1,8 +1,11 @@
 # <決定事項を表すタイトル>
 
 - Status: proposed
+<!-- proposed / accepted / rejected / deprecated / superseded by ADR-NNNN のいずれか -->
 - Date: YYYY-MM-DD
+<!-- 起草日。以後変更しない（ステータス変更時も更新しない） -->
 - Deciders:
+<!-- 任意。複数人で決定する場合は記載を推奨。指定がなければこの行ごと削除する -->
 - 関連ドキュメント: docs/survey/<slug>.md
 
 ## Context and Problem Statement
@@ -20,6 +23,13 @@
 ## Decision Outcome
 
 Chosen option: "<選択肢名>", because <理由>.
+
+<!-- 却下された場合（Status: rejected）は次の形式で書く:
+     Chosen option: なし（却下）, because <却下理由>.
+     セクション名は変更しない -->
+
+<!-- 既存ADRを置き換える場合は、置き換え元を明記する:
+     この決定は ADR-NNNN を置き換える。 -->
 
 ### Consequences
 
